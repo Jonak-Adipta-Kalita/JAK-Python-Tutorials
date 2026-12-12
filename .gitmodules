@@ -1,0 +1,3 @@
+[submodule "machine-learning"]
+	path = machine-learning
+	url = git@github.com:Jonak-Adipta-Kalita/JAK-Machine-Learning-Tutorials.git
