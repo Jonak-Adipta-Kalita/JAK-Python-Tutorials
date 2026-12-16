@@ -1,3 +1,6 @@
 [submodule "ds-and-ai"]
 	path = ds-and-ai
 	url = git@github.com:Jonak-Adipta-Kalita/JAK-DS-and-AI-Tutorials.git
+[submodule "dsa"]
+	path = dsa
+	url = git@github.com:Jonak-Adipta-Kalita/JAK-DSA-Tutorials.git
