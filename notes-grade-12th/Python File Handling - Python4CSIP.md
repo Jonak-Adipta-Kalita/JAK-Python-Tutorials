@@ -359,16 +359,3 @@ sys.stdout.write(...) # Works like `print()`
 sys.stdout.error(...) # Works like `print()` but with Errors
 ```
 
----
-# Permanent Notes
-- -> [[Python File Handling]]
-- -> [[Data Files]]
-- -> [[Python File Access Modes]]
-- -> [[Python File Reading Operations]]
-- -> [[Python File Writing Operations]]
-- -> [[Python Standard Streams]]
-- -> [[Python File Path]]
-- -> [[Python Binary File Operations]]
-- -> [[Python Pickle STD Module]]
-- -> [[Searching Data from Binary File]]
-- -> [[Updating Record in Binary File]]

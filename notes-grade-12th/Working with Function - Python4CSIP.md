@@ -252,13 +252,3 @@ print(my_list) # [1, 3]
 
     - Scales well & Membership is fast
 
----
-# Permanent Notes
-- -> [[Python Function]]
-- -> [[Parameters & Arguments of Python Function]]
-- -> [[Returning Values from Python Function]]
-- -> [[Python Variable Scope]]
-- -> [[Mutable Argument behavior in Python Function]]
-- -> [[Python Print Function]]
-- -> [[Python Input Function]]
-- -> [[Python Range Function]]

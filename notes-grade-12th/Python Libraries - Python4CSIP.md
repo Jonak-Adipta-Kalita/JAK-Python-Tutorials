@@ -242,17 +242,3 @@ package_name/              # Package Name (A Directory)
 
 - Drop the folder in `site-packages` or use `pip` to use it from anywhere :D
 
----
-# Permanent Notes
-- -> [[Python Modules & Libraries]]
-- -> [[Importing Python Modules]]
-- -> [[Python Standard Library]]
-- -> [[Python STDL Built-in Functions]]
-- -> [[Python STDL Modules]]
-- -> [[Python Math STD Module]]
-- -> [[Python Random STD Module]]
-- -> [[Python String STD Module]]
-- -> [[Python URLLIB STD Module]]
-- -> [[Python Webbrowser STD Module]]
-- -> [[Python Package]]
-- -> [[Creating Python Package]]

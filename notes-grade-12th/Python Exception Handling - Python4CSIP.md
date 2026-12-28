@@ -88,8 +88,3 @@ assert <condition>, "<Exception Message>"
 - **BaseException**: The root of all exceptions  
 - **Exception**: Base class for all non-system-exit exceptions
 
----
-# Permanent Notes
-- -> [[Python Exception Handling]]
-- -> [[Python Raising & Asserting Exceptions]]
-- -> [[Python Exceptions]]
